@@ -94,6 +94,7 @@ Run `composer install` and `composer test` from this repository. Tests boot Kirb
 with disposable runtime directories and never load project secrets or send real
 mail. The host kit can also run this suite with `composer test:plugins`.
 Panel text lives in `languages/blueprints/en.php`. The contract tests fail when
-blueprint text is a literal string or names a key that does not resolve.
+blueprint text is a literal string or names a key that does not resolve, or when
+a toggle's text uses a Kirby core key instead of a plugin key.
 
 Run `node --test tests/*.test.mjs` for the owned JavaScript behavior tests.
